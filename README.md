@@ -39,6 +39,7 @@ ml-stunting/
 
 ## Ringkasan Dataset & Preprocessing
 
+* **Dataset:** [Dataset Stunting](https://www.kaggle.com/datasets/rendiputra/stunting-balita-detection-121k-rows)
 * **Ukuran awal:** 120.999 baris × 4 kolom (`0` *missing values*).
 * **Pembersihan duplikat:** Ditemukan 81.574 baris duplikat identik (67,42%) yang dihapus sebelum *split data* untuk mencegah *data leakage*, menyisakan **39.425 baris unik**.
 * **Fitur input (3 fitur):** `Umur (bulan)` (0–60), `Jenis Kelamin` (`laki-laki` = 0, `perempuan` = 1), dan `Tinggi Badan (cm)` (40,01–128,00 cm).
