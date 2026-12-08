@@ -54,7 +54,7 @@ ml-stunting/
 
 ### 1. Clone Repository
 ```bash
-git clone [https://github.com/USERNAME/ml-stunting.git](https://github.com/USERNAME/ml-stunting.git)
+git clone [https://github.com/mzrk2004/ml-stunting.git](https://github.com/mzrk2004/ml-stunting.git)
 cd ml-stunting
 ```
 
